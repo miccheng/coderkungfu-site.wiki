@@ -1,5 +1,18 @@
 #Portfolio
 
+##Open Source Projects
+
+####[PHP-Queue](https://github.com/CoderKungfu/php-queue)
+* A unified front-end for different queuing backends. Includes a REST server, CLI interface and daemon runners.
+* Composer project listed on [Packagist](https://packagist.org/packages/coderkungfu/php-queue)
+
+####[HackerspaceSG Door Hack](https://github.com/miccheng/HSG-Door-Hack)
+* This is installed at [HackerspaceSG](http://hackerspacesg.com) to allow access to the magnetic door lock.
+* Its done with an [Arduino microcontroller](http://arduino.cc/en/Main/ArduinoBoardDuemilanove) that triggers a relay to open the door.
+* The "Door Open" trigger is access via a web server hosted on the Arduino via the [Arduino Ethernet Shield](http://arduino.cc/en/Main/ArduinoBoardEthernet).
+* The door is augmented with a separate [Raspberry Pi](http://www.raspberrypi.org/) to provide public access via the HackerspaceSG's own IPv6 network.
+* We build the [publicly accessible](http://door.hackerspace.sg) [HSG Door Web Interface](https://github.com/miccheng/hsgdoor). HSG members can trigger the "door open" signal with their door access PIN.
+
 ##Mobile
 ####Found iPhone App
 * Maintained the native iPhone application for Found.
