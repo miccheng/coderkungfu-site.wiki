@@ -1,4 +1,4 @@
 Welcome to the coderkungfu-site wiki!
 
-* [My Resume](resume)
-* [My Portfolio](Portfolio)
+* [My Resume](wiki/Resume)
+* [My Portfolio](wiki/Portfolio)
