@@ -21,8 +21,8 @@
 	* Private Messaging
 	* Sharing on Facebook / Twitter using ASI HttpRequest class
 
-####Sparklette Food and Dining Guide
-* Consumed content directly from Sparklette’s WordPress blog using a JSON API plugin.
+####[Sparklette Food and Dining Guide](http://itunes.apple.com/app/sparklette-dining-guide-restaurant/id432087984?mt=8)
+* Consumed content directly from [Sparklette](http://sparklette.net/)’s WordPress blog using a JSON API plugin.
 * Customized category listing and location / region search for food delights.
 * Push Notification when new articles are published.
 
@@ -39,7 +39,6 @@
 * Brought new life to an old traditional household brand.
 
 ####ACA Pacific Pte Ltd - Corporate Website Revamp
-
 * Needed to update their corporate website to reflect their regional presence as well as their widened range of products and services.
 * Created corporate site with multiple micro-site for individual sub-brands in the company.
 * Also integrated an events management system into the site to help them plan for training courses.
