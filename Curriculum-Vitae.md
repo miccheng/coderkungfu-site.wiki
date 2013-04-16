@@ -4,12 +4,14 @@
 
 ####[PHP-Queue](https://github.com/CoderKungfu/php-queue)
 * A unified front-end for different queuing backends. Includes a REST server, CLI interface and daemon runners.
-* Composer project listed on [Packagist](https://packagist.org/packages/coderkungfu/php-queue)
+* Composer project listed on [Packagist](https://packagist.org/packages/coderkungfu/php-queue).
+* Here's an example of how PHP-Queue was used with [IslamicEvents.sg](http://www.islamicevents.sg/) for their [Prayer Time Facebook App](http://www.islamicevents.sg/fb/prayertime/install/). ([presentation slides](https://speakerdeck.com/miccheng/php-queue-case-study-islamicevents-dot-sg)).
 
 ####[HackerspaceSG Door Hack](https://github.com/miccheng/HSG-Door-Hack)
 * This is installed at [HackerspaceSG](http://hackerspacesg.com) to allow access to the magnetic door lock.
 * Its done with an [Arduino microcontroller](http://arduino.cc/en/Main/ArduinoBoardDuemilanove) that triggers a relay to open the door.
 * The "Door Open" trigger is access via a web server hosted on the Arduino via the [Arduino Ethernet Shield](http://arduino.cc/en/Main/ArduinoBoardEthernet).
+* Here's a [presentation I made](https://speakerdeck.com/miccheng/hsg-door-hack-arduino-plus-raspberry-pi) at [Hack n Tell SG](http://sg.hackandtell.org/).
 * The door is augmented with a separate [Raspberry Pi](http://www.raspberrypi.org/) to provide public access via the HackerspaceSG's own IPv6 network.
 * We build the [publicly accessible](http://door.hackerspace.sg) [HSG Door Web Interface](https://github.com/miccheng/hsgdoor). HSG members can trigger the "door open" signal with their door access PIN.
 
