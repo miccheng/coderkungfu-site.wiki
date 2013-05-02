@@ -1,4 +1,9 @@
+#Michael Cheng Chi Mun 
+
 ![alt Michael Cheng](http://www.gravatar.com/avatar/cad06c496d78923202f2c30444fab2ea.png?s=200)
+
+Website: [http://coderkungfu.com](http://coderkungfu.com)<br/>
+Date of Birth: 04-Sept-1976
 
 ##Objectives
 * Building dynamic mobile, web and multimedia solutions.
@@ -15,10 +20,12 @@
 * Maintain all web assets - desktop browser site, mobile site for WAP browsers, touch based browsers and feature phones.
 * Co-web team lead. Kanban style project management with Jira.
 * Implemented PHPUnit and CIUnit testing frameworks into core systems.
-* Instrumental in removing Perl dependency from the core system.
+* Instrumental in removing Perl dependency from the core system (reducing 1/3 server load on the web cluster of 18 servers).
 * Lead Developer:
 	* Registration microsite revamp.
-	* Implementing registration via Facebook and external invitation (App Request) via Facebook.
+	* Implementing login with Facebook.
+	* Implementing registration via Facebook.
+	* Implementing external invitation via Facebook (App Request).
 * Core Team:
 	* Email-based registration to replace SMS-based registration.
 	* New referral system via email.
