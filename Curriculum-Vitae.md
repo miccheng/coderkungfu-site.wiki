@@ -83,6 +83,18 @@
 
 ##Custom Application Development
 
+###IPTV Implementation
+
+####VeeV.TV
+* Singapore-based Edutainment IPTV licensee.
+* Research & development team on building video streaming platform using Windows Media and Silverlight.
+* Build first proof-of-concept using C# on Silverlight.
+* Research on using set-top boxes with Intel based system-on-chip technology.
+* Developed first proof-of-concept for interactive online training via DimDim.
+* Implemented base LMS system using Moodle.
+* Tech lead for Future Schools pitch to Singapore MOE schools.
+
+
 ###Interactive E-Commerce Portals
 
 ####Mystic Vintage
