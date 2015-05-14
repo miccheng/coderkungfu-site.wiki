@@ -15,7 +15,14 @@ Date of Birth: 04-Sept-1976
 
 ##Work Experience
 
-###2012 – present: Senior Software Engineer, *mi33*
+###March 2014 – present: Engineer, *Neo Innovation Pte Ltd*
+* Neo is a full-stack innovation consulting firm that helps organizations incubate and scale impactful new product and business ideas.
+* Developer on web application projects in Ruby on Rails and Python Django.
+* Test Driven / Behaviour Driven Development. Pair-programming on all feature stories.
+* Scoping on prospective projects.
+* Participate in hiring process.
+
+###2012 – March 2014: Senior Software Engineer, *mig33* _(now migme)_
 * Social entertaiment platform, 7th fastest growing social network in 2013. Largest social network in Indonesia.
 * Maintain all web assets - desktop browser site, mobile site for WAP browsers, touch based browsers and feature phones.
 * Co-web team lead. Kanban style project management with Jira.
